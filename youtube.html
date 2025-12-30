@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Youtube.com Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/Styles/video.css">
+    <link rel="stylesheet" href="/Styles/header.css ">
+    <link rel="stylesheet" href="/Styles/general.css ">
+    <link rel="stylesheet" href="/Styles/sidebar.css ">
+  </head>
+  <body>
+    <header class="header">
+      <div class="left-section">
+        <img class="hamburger-menu" src="Icons/hamburger-menu.svg">
+        <img class="youtube-logo" src="Icons/youtube-logo.svg" alt="">
+      </div>
+      <div class="middle-section"> 
+        <input class="search-bar" type="text" placeholder="Search">
+        <button class="search-button">
+          <img class="search-icon" src="Icons/search.svg">
+          <div class="tooltip">Search</div>
+        </button>
+        <!-- Put position absolute inside position relative-->
+        <button class="voice-search-button">
+          <img class="voice-search-icon" src="Icons/voice-search-icon.svg" >
+          <div class="tooltip">Search with your voice</div>
+        </button>
+      </div>
+      <div class="right-section">
+        <div class="upload-icon-container">
+          <img class="upload-icon" src="Icons/upload.svg">
+          <div class="tooltip">Create </div>
+        </div>
+        <div class="youtube-apps-icon-container">
+          <img class="youtube-apps-icon" src="Icons/youtube-apps.svg">
+          <div class="tooltip">YouTube Apps</div>
+        </div>
+        <div class="notifications-icon-container">
+          <img class="notifications-icon" src="Icons/notifications.svg">
+          <div class="notifications-count">3</div>
+          <div class="tooltip">Notifications</div>
+        </div>
+        <img class="current-user-picture" src="Channel-pics/channel-00.jpg">
+      </div>
+    </header>
+
+    <nav class="sidebar">
+      <div class="sidebar-link">
+        <img src="Icons/home.svg" >
+        <div>Home</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Icons/explore.svg" >
+        <div>Explore</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Icons/subscriptions.svg" >
+        <div>Subscriptions</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Icons/originals.svg" >
+        <div>Orignals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Icons/youtube-music.svg" >
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Icons/library.svg" >
+        <div>Library</div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="video-grid">
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="ThumNails/thumbnail-1.webp">
+            </a>
+            <div class="video-time">14:20 </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/c/mkbhd" target="_blank">
+                  <img class="profile-picture" src="Channel-pics/channel-1.jpeg" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-1.jpeg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Marques Brownlee
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      15m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Talking Tech and AI with Google CEO Sundar Pichai!
+                </p>
+              </a>
+
+              <p class="video-author">
+                Marques Brownlee
+              </p>
+
+              <p class="video-stats">
+                3.4M views &#183; 6 months ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=mP0RAo9SKZk" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="./ThumNails/thumbnail-2.webp">
+            </a>
+            <div class="video-time">8:22</div>
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@markiplier" target="_blank">
+                  <img src="Channel-pics/channel-2.jpeg" class="profile-picture" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-2.jpeg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Markiplier
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      38.1m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=mP0RAo9SKZk" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Try Not To Laugh Challenge #9
+                </p>
+              </a>
+
+            <p class="video-author">
+              Markiplier
+            </p>
+
+            <p class="video-stats">
+              19M views &#183; 4 years ago
+            </p>
+            </div>
+          </div>
+        </div> 
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=TtPXvEcE11E" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="ThumNails/Thumbnail.avif">
+            </a>
+            <div class="video-time">11:32:04</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@SuperSimpleDev" target="_blank">
+                  <img class="profile-picture" src="Channel-pics/channel-03.jpg" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-03.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      SuperSimpleDev
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      758k subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>            
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=TtPXvEcE11E" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  React Tutorial Full Course - Beginner to Pro
+                </p>
+              </a>
+              
+              <p class="video-author">
+                SuperSimpleDev
+              </p>
+
+              <p class="video-stats">
+                463k views &#183; 3 months ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=cfgZjsIdJxU" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="./ThumNails/Thumbnail04.avif">
+            </a>
+            <div class="video-time">18:52</div>
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@MaxAmini" target="_blank">
+                  <img src="Channel-pics/channel-04.jpg" class="profile-picture" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-04.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Max Amini
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      3.66m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=cfgZjsIdJxU" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Top 10 Bengaluru &#124; Max Amini &#124; Standup comedy
+                </p>
+              </a>
+              
+
+            <p class="video-author">
+              Max Amini
+            </p>
+
+            <p class="video-stats">
+              3.4M views &#183; 4 months ago
+            </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=PiNN-HmHu7A" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="ThumNails/Thumbnail05.avif">
+            </a>
+            <div class="video-time">21:08 </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@askvinh" target="_blank">
+                  <img class="profile-picture" src="Channel-pics/channel-05.jpg" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-05.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Vinh Giang
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      4.18m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=PiNN-HmHu7A" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  9 Habits for Clearer Speaking (I Wish I Knew Sooner)
+                </p>
+              </a>
+
+              <p class="video-author">
+                Vinh Giang
+              </p>
+
+              <p class="video-stats">
+                2.5M views &#183; 5 months ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=FgakZw6K1QQ" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="./ThumNails/Thumbnail12.avif">
+            </a>
+            <div class="video-time">21:58</div>
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@statquest" target="_blank">
+                  <img src="Channel-pics/channel-12.jpg" class="profile-picture" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-12.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      StatQuest with Josh Starmer
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      1.56m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=FgakZw6K1QQ" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  StatQuest: Principal Component Analysis (PCA), Step-by-Step
+                </p>
+              </a>
+  
+            <p class="video-author">
+              StatQuest with Josh Starmer
+            </p>
+
+            <p class="video-stats">
+              3.4M views &#183; 7 years ago
+            </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/wQQR60KtnFY?si=24vBMsTph89XMV2Z" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="./ThumNails/Thumbnail06.avif">
+            </a>
+            <div class="video-time">23:32:47</div>
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@AlexTheAnalyst" target="_blank">
+                  <img src="Channel-pics/channel-06.jpg" class="profile-picture" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-06.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Alex The Analyst
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      1.24m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+
+            <div class="video-info">
+              <a href="https://youtu.be/wQQR60KtnFY?si=24vBMsTph89XMV2Z" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Ultimate Data Analyst Bootcamp [24 Hours!] for FREE | SQL, Excel, Tableau, Power BI, Python, Azure 23 hours
+                </p>
+              </a>
+  
+            <p class="video-author">
+              Alex The Analyst
+            </p>
+
+            <p class="video-stats">
+              919k views &#183; 1 years ago
+            </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="ThumNails/Thumbnail07.avif">
+            </a>
+            <div class="video-time">7:58 </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@3blue1brown" target="_blank">
+                  <img class="profile-picture" src="Channel-pics/channel-07.jpg" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-07.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      3Blue1Brown
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      7.99m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Large Language Models explained briefly
+                </p>
+              </a>
+
+              <p class="video-author">
+                3Blue1Brown
+              </p>
+
+              <p class="video-stats">
+                4.8M views &#183; 1 year ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=KyfUysrNaco&t=2075s" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="./ThumNails/Thumbnail08.avif">
+            </a>
+            <div class="video-time">3:16:19</div>
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@ChrisWillx" target="_blank">
+                  <img src="Channel-pics/channel-08.jpg" class="profile-picture" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-08.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Chris Williamson
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      4.03m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=KyfUysrNaco&t=2075s" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  44 Harsh Truths About The Game Of Life - Naval Ravikant (4K)
+                </p>
+              </a>
+
+            <p class="video-author">
+              Chris Williamson
+            </p>
+
+            <p class="video-stats">
+              3.9M views &#183; 8 months ago
+            </p>
+            </div>
+          </div>
+        </div> 
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=H14bBuluwB8" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="ThumNails/Thumbnail09.avif">
+            </a>
+            <div class="video-time">6:12</div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@TED" target="_blank">
+                  <img class="profile-picture" src="Channel-pics/channel-09.jpg" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-09.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      TED
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      27m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>            
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=H14bBuluwB8" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Grit: The Power of Passion and Perseverance | Angela Lee Duckworth | TED
+                </p>
+              </a>
+              
+              <p class="video-author">
+                TED
+              </p>
+
+              <p class="video-stats">
+                17M views &#183; 12 years ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=3E_jDJST69s" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="./ThumNails/Thumbnail10.avif">
+            </a>
+            <div class="video-time">1:09:30</div>
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@pragmaticengineer" target="_blank">
+                  <img src="Channel-pics/channel-10.jpg" class="profile-picture" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-10.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      The Pragmatic Engineer
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      325k subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=3E_jDJST69s" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  From Software Engineer to AI Engineer - with Janvi Kalra
+                </p>
+              </a>
+
+            <p class="video-author">
+              The Pragmatic Engineer
+            </p>
+
+            <p class="video-stats">
+              238k views &#183; 7 months ago
+            </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=-uleG_Vecis" target="_blank" class="video-title-link">
+              <img class="thumbnail" src="ThumNails/Thumbnail11.avif">
+            </a>
+            <div class="video-time">13:07 </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@Fireship" target="_blank">
+                  <img class="profile-picture" src="Channel-pics/channel-11.jpg" >
+                </a>
+                <div class="channel-tooltip">
+                  <img src="Channel-pics/channel-11.jpg" class="channel-tooltip-picture">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Fireship
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      4.07m subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+
+            <div class="video-info">
+              <a href="https://www.youtube.com/watch?v=-uleG_Vecis" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  100+ Computer Science Concepts Explained
+                </p>
+              </a>
+
+              <p class="video-author">
+                Fireship
+              </p>
+
+              <p class="video-stats">
+                3.1M views &#183; 3 years ago
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+  </body>
+</html>  
+ 
